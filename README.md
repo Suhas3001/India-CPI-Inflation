@@ -38,5 +38,7 @@ Data cleaning and analysis techniques
 Provided actionable insights into inflation drivers and event impacts.
 Enabled data-driven decision-making for policy and business planning.
 
+Note:
+All calculations and visualizations are contained within the Excel workbook for easy access and reproducibility.
 
 
